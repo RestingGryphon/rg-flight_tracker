@@ -365,11 +365,11 @@ local function RefreshParentAddonList(registry, listFontString)
 	end)
 
 	if #entries == 0 then
-		listFontString:SetText("Expand GreenBrickSoftware in the left sidebar to configure installed addons.")
+		listFontString:SetText("Expand RG's Simple Suite in the left sidebar to configure installed addons.")
 		return
 	end
 
-	local lines = { "Installed GreenBrickSoftware AddOns:" }
+	local lines = { "Installed RG's Simple Suite AddOns:" }
 	for i = 1, #entries do
 		local e = entries[i]
 		if e.description and e.description ~= "" then
@@ -382,7 +382,7 @@ local function RefreshParentAddonList(registry, listFontString)
 end
 
 local function BuildParentOverviewPanel(registry)
-	local parentFrame = CreateFrame("Frame", "GreenBrickSoftwareOptionsPanel", UIParent)
+	local parentFrame = CreateFrame("Frame", "RGSimpleSuiteOptionsPanel", UIParent)
 	parentFrame.name = PARENT_CATEGORY_NAME
 
 	local title = parentFrame:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
@@ -395,7 +395,7 @@ local function BuildParentOverviewPanel(registry)
 
 	local hint = parentFrame:CreateFontString(nil, "ARTWORK", "GameFontDisableSmall")
 	hint:SetPoint("TOPLEFT", subtitle, "BOTTOMLEFT", 0, -8)
-	hint:SetText("Expand GreenBrickSoftware in the AddOns list to configure each addon.")
+	hint:SetText("Expand RG's Simple Suite in the AddOns list to configure each addon.")
 
 	local addonsList = parentFrame:CreateFontString(nil, "ARTWORK", "GameFontHighlightSmall")
 	addonsList:SetPoint("TOPLEFT", hint, "BOTTOMLEFT", 0, -16)
