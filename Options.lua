@@ -424,16 +424,16 @@ function ns.InitOptions()
 
 	if Settings and Settings.RegisterCanvasLayoutCategory and Settings.RegisterAddOnCategory then
 		if Settings.RegisterCanvasLayoutSubcategory then
-			if not registry.parentCategory then
+			local rgParent = GetRGParentCategory()
+			if not rgParent then
 				local parentFrame = registry.parentFrame or BuildParentOverviewPanel(registry)
-				local parentCategory = GetRGParentCategory() or Settings.RegisterCanvasLayoutCategory(parentFrame, PARENT_CATEGORY_NAME)
-				Settings.RegisterAddOnCategory(parentCategory)
-				registry.parentCategory = parentCategory
+				rgParent = Settings.RegisterCanvasLayoutCategory(parentFrame, PARENT_CATEGORY_NAME)
+				Settings.RegisterAddOnCategory(rgParent)
 				registry.parentFrame = parentFrame
 			end
+			registry.parentCategory = rgParent
 
-			local subCategory = Settings.RegisterCanvasLayoutSubcategory(registry.parentCategory, panel, panel.name)
-			Settings.RegisterAddOnCategory(subCategory)
+			local subCategory = Settings.RegisterCanvasLayoutSubcategory(rgParent, panel, "Simple Flight Tracker")
 			ns.settingsCategory = subCategory
 		else
 			local category = Settings.RegisterCanvasLayoutCategory(panel, panel.name)
