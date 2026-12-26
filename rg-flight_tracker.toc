@@ -1,7 +1,7 @@
 ## Interface: 120100, 120105, 120107, 16001, 11508, 11509
-## Title: GB Flight Tracker
+## Title: RG's Simple Flight Tracker
 ## Notes: Tracks flight path progress, stop markers, remaining time, and early landing while in flight.
-## Author: GreenBrickSoftware
+## Author: Resting Gryphon
 ## Version: 0.1.0
 ## X-License: MIT
 ## IconTexture: Interface\Icons\Ability_Mount_Gryphon_01

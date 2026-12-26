@@ -325,7 +325,7 @@ local function BuildOptionsPanel()
 	return panel
 end
 
-local PARENT_CATEGORY_NAME = "GreenBrickSoftware"
+local PARENT_CATEGORY_NAME = "RG's Simple Suite"
 
 local function RegisterAddonInRegistry(registry, title, description)
 	registry.addons = registry.addons or {}
@@ -426,7 +426,7 @@ function ns.InitOptions()
 		if Settings.RegisterCanvasLayoutSubcategory then
 			if not registry.parentCategory then
 				local parentFrame = registry.parentFrame or BuildParentOverviewPanel(registry)
-				local parentCategory = Settings.RegisterCanvasLayoutCategory(parentFrame, PARENT_CATEGORY_NAME)
+				local parentCategory = GetRGParentCategory() or Settings.RegisterCanvasLayoutCategory(parentFrame, PARENT_CATEGORY_NAME)
 				Settings.RegisterAddOnCategory(parentCategory)
 				registry.parentCategory = parentCategory
 				registry.parentFrame = parentFrame

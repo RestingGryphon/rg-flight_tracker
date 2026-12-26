@@ -15,12 +15,12 @@ A lightweight, library-free World of Warcraft addon that tracks flight path prog
 - **Flight speed perk normalization & dynamic scaling**: All timings stored in `DefaultRoutes.lua`, `GBFlightTrackerDB`, and `/gbft export` are canonical base unbuffed (`1.00x`) durations. Observed flights are normalized (`base = observed × multiplier`) on landing, while live ETAs, stop markers, and flight map hover tooltips scale dynamically (`effective = base ÷ multiplier`) via auto-detection (**Frequent Flier** `+20%`, **Ride Like the Wind** `+25%`, **Khaz Algar Flight Master** `+25%`) or a manual Settings/`/gbft speed` override.
 - **In-game route export**: Run `/gbft export` (or click **Export Learned Routes** in Settings) to open a scrollable copyable modal with your learned base `1.00x` timings formatted as deterministic, ready-to-paste `DefaultRoutes.lua` entries (`["From -> To"] = 123,`).
 - **"Request Stop" button**: Prominent in-flight button calling `TaxiRequestEarlyLanding()` to land at the next flight master, cleanly transitioning to `"Stopping at next..."` once active (and staying synchronized if early landing is triggered via Blizzard UI or macro).
-- **Native Blizzard Settings panel & slash commands**: Pure Lua with zero external libraries (no Ace3 or LibStub); groups under **Options → AddOns → GreenBrickSoftware → GB Flight Tracker** using the modern `Settings` API with legacy `InterfaceOptions` fallback.
+- **Native Blizzard Settings panel & slash commands**: Pure Lua with zero external libraries (no Ace3 or LibStub); groups under **Options → AddOns → Resting Gryphon → GB Flight Tracker** using the modern `Settings` API with legacy `InterfaceOptions` fallback.
 
 ## Usage
 
 ### Blizzard Settings Panel
-Open **Game Menu (Esc) → Options → AddOns → GreenBrickSoftware → GB Flight Tracker** (or run `/gbft` / `/gbft options` / `/flighttracker`):
+Open **Game Menu (Esc) → Options → AddOns → Resting Gryphon → GB Flight Tracker** (or run `/gbft` / `/gbft options` / `/flighttracker`):
 
 - **Enable GB Flight Tracker while in flight**: Toggle automatic display while on a flight path.
 - **Lock tracker frame** / **Unlock / Preview**: Toggle between in-flight-only mode and the draggable multi-hop preview frame.
