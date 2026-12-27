@@ -206,7 +206,7 @@ local function BuildOptionsPanel()
 
 	local enableCheck = CreateFrame("CheckButton", "GBFlightTrackerEnableCheck", panel, "UICheckButtonTemplate")
 	enableCheck:SetPoint("TOPLEFT", subtitle, "BOTTOMLEFT", -2, -16)
-	SetCheckboxText(enableCheck, "Enable GB Flight Tracker while in flight")
+	SetCheckboxText(enableCheck, "Enable RG's Simple Flight Tracker while in flight")
 	enableCheck:SetScript("OnClick", function(self)
 		if ns.SetEnabled then
 			ns.SetEnabled(self:GetChecked())

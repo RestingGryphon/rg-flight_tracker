@@ -1,7 +1,7 @@
 local addonName, ns = ...
 
 ns.ADDON_NAME = addonName
-ns.TITLE = "GB Flight Tracker"
+ns.TITLE = "RG's Simple Flight Tracker"
 
 ns.SCALE_MIN = 0.7
 ns.SCALE_MAX = 1.5
